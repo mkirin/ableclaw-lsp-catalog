@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "https://github.com/mkirin/ableclaw-lsp-catalog",
-  "publishedAt": "2026-05-17T07:54:00.967Z",
+  "publishedAt": "2026-12-11T17:21:56.183Z",
   "extensions": [
     {
       "id": "java-spring",
@@ -28,8 +28,8 @@
         "spring-boot-properties",
         "spring-boot-properties-yaml"
       ],
-      "sizeBytes": 134143496,
-      "released": "2026-05-17",
+      "sizeBytes": 135744112,
+      "released": "2026-12-11",
       "changelogUrl": "https://github.com/eclipse-jdtls/eclipse.jdt.ls/releases",
       "requirements": {
         "java": {
@@ -40,10 +40,10 @@
         {
           "id": "jdt.ls",
           "name": "eclipse.jdt.ls",
-          "version": "1.59.0-202605111959",
-          "sizeBytes": 51543088,
-          "downloadUrl": "https://download.eclipse.org/jdtls/snapshots/jdt-language-server-1.59.0-202605111959.tar.gz",
-          "sha256": "b424b81e8d98eb57d0a93a98ed2b0f27ce6fee6b10ef26195b96b59eaf0405d8",
+          "version": "1.65.0-202612102129",
+          "sizeBytes": 50624128,
+          "downloadUrl": "https://download.eclipse.org/jdtls/snapshots/jdt-language-server-1.65.0-202612102129.tar.gz",
+          "sha256": "ed8311d037f30a62ebeb7232e35ceb8a5592d5ddceb50ce56059bf4c364f1b3b",
           "unpack": "tar.gz",
           "launcher": {
             "command": "${java}",
@@ -70,10 +70,10 @@
         {
           "id": "spring-boot-ls",
           "name": "spring-boot-language-server (vsix)",
-          "version": "2.1.2-RC1",
-          "sizeBytes": 82600408,
-          "downloadUrl": "https://github.com/spring-projects/spring-tools/releases/download/vscode-spring-boot-2.1.2-RC1/vscode-spring-boot-2.1.2-RC1.vsix",
-          "sha256": "ce430345704d1114d510f433d769ceb6c15f06337093aca761cfe0cbd88cc478",
+          "version": "5.5.0.RELEASE",
+          "sizeBytes": 85119984,
+          "downloadUrl": "https://github.com/spring-projects/spring-tools/releases/download/5.5.0.RELEASE/vscode-spring-boot-2.5.0-RC2.vsix",
+          "sha256": "afb237375fe2ed73734c49af2378c3b47c718f7694b6e381c5e523c70f38fa5d",
           "unpack": "zip",
           "launcher": {
             "command": "${java}",
